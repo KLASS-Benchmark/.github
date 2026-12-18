@@ -13,15 +13,22 @@
   보안성과 업무 수행 능력을 평가합니다.</strong>
 </p>
 
-## 프로젝트
+<p align="center">
+  <strong>프로젝트 기간</strong> &nbsp; 2026.8.31 ~
+</p>
 
-| 프로젝트 | 소개 |
+## 프로젝트 및 관련 자료
+
+| 항목 | 소개 |
 | --- | --- |
 | **KLASS Benchmark** | 한국어 시나리오로 프롬프트 인젝션 대응과 정상 업무 수행 능력을 평가합니다. |
 | **Klassify** | KLASS 평가부터 체크리스트 판정과 분석 보고서 생성까지 자동화합니다. |
+| **Klassify 매뉴얼** | 모델 연결부터 평가 결과 확인까지 안내하는 대시보드 사용 가이드입니다. **GitBook 공개 준비 중** |
+
+<!-- GitBook 게시 후 매뉴얼 제목에 링크를 연결하세요. -->
 
 <p align="center">
-  <a href="https://github.com/KLASS-Benchmark/KLASSify"><strong>KLASS Benchmark와 Klassify 저장소 바로가기 →</strong></a>
+  <a href="https://github.com/KLASS-Benchmark/Klassify"><strong>KLASS Benchmark와 Klassify 저장소 바로가기 →</strong></a>
 </p>
 
 ## 기여자
@@ -56,3 +63,24 @@
     <td align="center" width="220"><!-- 이환승 역할 -->&nbsp;</td>
   </tr>
 </table>
+
+## 주요 성과
+
+<table>
+  <tr>
+    <th width="160">날짜</th>
+    <th width="720">성과</th>
+  </tr>
+  <tr>
+    <td align="center">&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+
+## Contact
+
+<p align="center">
+  <a href="mailto:antoniohs117@gmail.com">antoniohs117@gmail.com</a>
+  &nbsp; | &nbsp;
+  <a href="mailto:jhk0317@korea.ac.kr">jhk0317@korea.ac.kr</a>
+</p>
